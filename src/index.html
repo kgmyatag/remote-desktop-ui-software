@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind Css Template - Remote Desktop Software UI</title>
+    <link rel="stylesheet" href="./output.css">
+    <link rel="icon" href="../favicon.svg" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <style>
+        .switch {
+            position: relative;
+            display: inline-block;
+            width: 60px;
+            height: 34px;
+        }
+
+        .switch input {
+            opacity: 0;
+            width: 0;
+            height: 0;
+        }
+
+        .slider {
+            position: absolute;
+            cursor: pointer;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: #ccc;
+            -webkit-transition: .4s;
+            transition: .4s;
+        }
+
+        .slider:before {
+            position: absolute;
+            content: "";
+            height: 26px;
+            width: 26px;
+            left: 4px;
+            bottom: 4px;
+            background-color: white;
+            -webkit-transition: .4s;
+            transition: .4s;
+        }
+
+        input:checked+.slider {
+            background-color: #00c951;
+        }
+
+        input:focus+.slider {
+            box-shadow: 0 0 1px #00c951;
+        }
+
+        input:checked+.slider:before {
+            -webkit-transform: translateX(26px);
+            -ms-transform: translateX(26px);
+            transform: translateX(26px);
+        }
+
+        /* Rounded sliders */
+        .slider.round {
+            border-radius: 34px;
+        }
+
+        .slider.round:before {
+            border-radius: 50%;
+        }
+    </style>
+</head>
+
+<body class="dark:bg-slate-900">
+    <!-- Navigation Section Start -->
+    <nav class="shadow dark:bg-slate-800 bg-white fixed top-0 left-0 z-10 w-full">
+        <div class="container mx-auto p-3">
+            <div class="flex justify-between items-center">
+                <a href="#home-section" class="nav-brand">
+                    <img src="../assets/img/icons/vanilla-logo.svg" alt="">
+                </a>
+                <ul class="navbar-navs flex flex-col justify-center items-center md:flex-row md:items-center gap-y-3 md:gap-y-0 md:gap-x-5 fixed w-full h-screen top-0 -right-full transition-all duration-500 bg-slate-900 md:static md:max-w-fit md:max-h-fit md:bg-transparent z-10"
+                    id="nav-toggle-menu">
+                    <li class="nav-list">
+                        <a href="#home-section" class="nav-list-item text-green-500 font-bold">Home</a>
+                    </li>
+                    <li class="nav-list">
+                        <a href="#why-section"
+                            class="nav-list-item dark:text-slate-300 text-slate-600 hover:text-green-500">Why?</a>
+                    </li>
+                    <li class="nav-list">
+                        <a href="#feature-section"
+                            class="nav-list-item dark:text-slate-300 text-slate-600 hover:text-green-500">Feature</a>
+                    </li>
+                    <li class="nav-list">
+                        <a href="#client-section"
+                            class="nav-list-item dark:text-slate-300 text-slate-600 hover:text-green-500">Clients</a>
+                    </li>
+                </ul>
+
+                <div class="dark-mode flex items-center gap-x-3">
+                    <label class="switch" id="toggleB">
+                        <input type="checkbox" id="inputCheck">
+                        <span class="slider round"></span>
+                    </label>
+                    <div class="menu-icons">
+                        <div class="cursor-pointer inline-block md:hidden" id="open-nav">
+                            <i class="fa-solid fa-bars fa-xl dark:text-slate-300"></i>
+                        </div>
+                        <div class="fixed top-0 -right-full transition-all duration-300 md:hidden md:static cursor-pointer z-10 border border-slate-800 p-3 bg-green-500"
+                            id="close-nav">
+                            <i class="fa-solid fa-xmark fa-xl text-slate-300"></i>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+    <!-- Navigation Section End -->
+
+    <!-- Banner Section Start -->
+    <section class="h-screen flex items-center" id="home-section">
+        <div class="container mx-auto p-5 text-center">
+            <h1 class="text-5xl md:text-6xl lg:text-8xl font-bold mb-3 text-slate-600 dark:text-slate-300">Access. <span
+                    class="text-green-500">Now.</span>
+            </h1>
+            <p class="text-base md:text-xl font-medium text-slate-600 dark:text-slate-300">Access any device at any
+                time. From anywhere.
+                Always secure
+                and
+                fast.</p>
+            <div
+                class="button-group flex flex-col items-center gap-y-3 md:flex-row md:justify-center md:items-center md:gap-x-3 mt-5">
+                <button type="button"
+                    class="text-white bg-green-500 border border-green-500 py-3 px-6 rounded-full hover:text-green-500 hover:bg-white transition duration-500 cursor-pointer w-[200px]">
+                    <i class="fa-solid fa-download"></i> Download Now
+                </button>
+                <button type="button"
+                    class="text-green-500 border border-green-500 py-3 px-6 rounded-full cursor-pointer hover:bg-green-500 hover:text-white transition duration-500 w-[200px]">
+                    <i class="fa-brands fa-first-order"></i> Order Now
+                </button>
+            </div>
+        </div>
+    </section>
+    <!-- Banner Section End -->
+
+    <!-- Why Section Start -->
+    <section id="why-section">
+        <div class="container mx-auto py-10 px-1.5 sm:px-5 text-center md:text-left">
+            <h3 class="text-green-500 text-base lg:text-lg mt-5">Remote Desktop Software</h3>
+            <h1 class="text-4xl md:text-6xl lg:text-8xl font-medium my-5 text-slate-600 dark:text-slate-300">Overcoming
+                <br> Distance
+            </h1>
+            <p
+                class="text-slate-600 dark:text-slate-300 w-4/5 lg:w-3/5 text-justify font-medium my-5 mx-auto md:mx-0 leading-[30px]">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Et explicabo in fugit ullam sequi id, quas
+                ducimus? Blanditiis dicta ab itaque. Aliquid temporibus magnam veniam amet at vel. Necessitatibus,
+                aperiam! Lorem ipsum dolor, sit amet consectetur adipisicing elit. Perferendis, iste.
+            </p>
+            <button type="button"
+                class="text-white bg-green-500 hover:text-green-500 hover:bg-white border border-green-500 transition-all duration-500 py-3 px-6 w-[165px] rounded-full cursor-pointer">Learn
+                More</button>
+        </div>
+    </section>
+    <!-- Why Section End -->
+
+    <!-- Future Section Start -->
+    <section id="feature-section">
+        <div class="container mx-auto py-10 px-5">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-3 justify-between items-center">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div
+                        class="text-center p-3 border border-green-200 hover:border-green-500 rounded-xl cursor-pointer scale-95 hover:scale-100 transition-all duration-500 hover:bg-green-500 group">
+                        <i
+                            class="fa-solid fa-plane-circle-check text-green-500 text-3xl my-3 group-hover:text-white transition-all duration-500"></i>
+                        <h1 class="text-green-500 text-2xl mb-3 group-hover:text-white transition-all duration-500">
+                            Blazing fast</h1>
+                        <p class="leading-[30px] text-slate-600 dark:text-slate-300">
+                            Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                            Dicta nemo laudantium?
+                        </p>
+                    </div>
+                    <div
+                        class="text-center p-3 border border-green-200 hover:border-green-500 rounded-xl cursor-pointer scale-95 hover:scale-100 transition-all duration-500 hover:bg-green-500 group">
+                        <i
+                            class="fa-solid fa-desktop text-green-500 text-3xl my-3 group-hover:text-white transition-all duration-500"></i>
+                        <h1 class="text-green-500 text-2xl mb-3 group-hover:text-white transition-all duration-500">
+                            Lightweight</h1>
+                        <p class="leading-[30px] text-slate-600 dark:text-slate-300">
+                            Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                            Dicta nemo laudantium?
+                        </p>
+                    </div>
+                    <div
+                        class="text-center p-3 border border-green-200 hover:border-green-500 rounded-xl cursor-pointer scale-95 hover:scale-100 transition-all duration-500 hover:bg-green-500 group">
+                        <i
+                            class="fa-solid fa-file-shield text-green-500 text-3xl my-3 group-hover:text-white transition-all duration-500"></i>
+                        <h1 class="text-green-500 text-2xl mb-3 group-hover:text-white transition-all duration-500">
+                            Secure</h1>
+                        <p class="leading-[30px] text-slate-600 dark:text-slate-300">
+                            Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                            Dicta nemo laudantium?
+                        </p>
+                    </div>
+                    <div
+                        class="text-center p-3 border border-green-200 hover:border-green-500 rounded-xl cursor-pointer scale-95 hover:scale-100 transition-all duration-500 hover:bg-green-500 group">
+                        <i
+                            class="fa-solid fa-display text-green-500 text-3xl my-3 group-hover:text-white transition-all duration-500"></i>
+                        <h1 class="text-green-500 text-2xl mb-3 group-hover:text-white transition-all duration-500">
+                            Everywhere</h1>
+                        <p class="leading-[30px] text-slate-600 dark:text-slate-300">
+                            Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                            Dicta nemo laudantium?
+                        </p>
+                    </div>
+                </div>
+                <div class="p-3 text-center">
+                    <h1 class="text-2xl md:text-3xl my-5 w-1/2 mx-auto text-slate-600 dark:text-slate-300">Why 500+
+                        million users love AnyDesk</h1>
+                    <button
+                        class="text-white hover:text-green-500 bg-green-500 hover:bg-white border border-green-500 rounded-full transition-all duration-500 py-3 px-6 w-[200px] cursor-pointer">Discover</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Future Section End -->
+
+    <!-- Client Section Start -->
+    <section id="client-section">
+        <div class="container flex flex-col md:flex-row md:justify-between md:items-center gap-5 mx-auto py-10 px-5">
+            <div class="shadow w-full p-5">
+                <h1 class="text-green-500 font-bold text-xl lg:text-3xl">500+ Million</h1>
+                <p class="text-slate-500 font-medium text-base lg:text-lg mt-3">Downloads</p>
+            </div>
+            <div class="shadow w-full p-5">
+                <h1 class="text-green-500 font-bold text-xl lg:text-3xl">400+ Million</h1>
+                <p class="text-slate-500 font-medium text-base lg:text-lg mt-3">Sessions per month</p>
+            </div>
+            <div class="shadow w-full p-5">
+                <h1 class="text-green-500 font-bold text-xl lg:text-3xl">300+ Million</h1>
+                <p class="text-slate-500 font-medium text-base lg:text-lg mt-3">Bridged miles per month</p>
+            </div>
+        </div>
+    </section>
+    <!-- Client Section End -->
+
+    <!-- Solution Section Start -->
+    <section>
+        <div class="container mx-auto py-10 px-5">
+            <h1 class="p-3 text-center text-3xl font-semibold mb-5 text-slate-600 dark:text-slate-300">Vanilla fits your
+                needs</h1>
+            <div class="flex flex-col items-center lg:flex-row lg:items-end gap-5">
+                <div class="text-center  p-5 rounded w-full md:w-4/5 mx-auto shadow">
+                    <img src="../assets/img/icons/house-heart.svg" alt="" class="w-15 h-15 mx-auto">
+                    <h3 class="text-lg font-medium my-5 text-slate-600 dark:text-slate-300">Runs in Cloud or On-Premises
+                    </h3>
+                    <p class="text-slate-500 mb-3">Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste magni
+                        officiis accusantium id
+                        libero quaerat voluptatem ipsum similique ab odio!</p>
+                    <a href="#" class="text-green-500 underline cursor-pointer">Learn More</a>
+                </div>
+                <div class="text-center  p-5 rounded w-full md:w-4/5 mx-auto shadow">
+                    <img src="../assets/img/icons/phone-action-check.svg" alt="" class="w-15 h-15 mx-auto">
+                    <h3 class="text-lg font-medium my-5 text-slate-600 dark:text-slate-300">Full Mobile Support</h3>
+                    <p class="text-slate-500 mb-3">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Culpa
+                        suscipit quae dolor corrupti. Quaerat, architecto.</p>
+                    <a href="#" class="text-green-500 underline cursor-pointer">Learn More</a>
+                </div>
+                <div class="text-center  p-5 rounded w-full md:w-4/5 mx-auto shadow">
+                    <img src="../assets/img/icons/color-brush-paint.svg" alt="" class="w-15 h-15 mx-auto">
+                    <h3 class="text-lg font-medium my-5 text-slate-600 dark:text-slate-300">Flexibility & Customization
+                    </h3>
+                    <p class="text-slate-500 mb-3">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nesciunt
+                        deserunt quis similique culpa officiis excepturi quibusdam ipsum dolorem alias aliquid
+                        laudantium numquam, commodi minus unde?</p>
+                    <a href="#" class="text-green-500 underline cursor-pointer">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Solution Section End -->
+
+    <!-- Download Section Start -->
+    <section>
+        <div class="container mx-auto py-10 px-5">
+            <h1 class="text-2xl md:text-3xl text-center font-semibold text-slate-600 dark:text-slate-300">
+                Every Operating System, <br> Every Device
+            </h1>
+            <p class="text-slate-500 text-base md:text-lg tracking-wide text-center font-medium mt-3">Vanilla runs
+                native
+                clients on all major
+                platforms.</p>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-x-3 gap-y-5 my-20 cursor-pointer">
+                <div class="text-center">
+                    <img src="../assets/img/brands/window-logo.svg" alt="" class="w-20 h-20 mx-auto">
+                    <p class="font-medium mt-3 text-slate-600 dark:text-slate-300">Windows</p>
+                </div>
+                <div class="text-center">
+                    <img src="../assets/img/brands/macos-logo.svg" alt="" class="w-20 h-20 mx-auto">
+                    <p class="font-medium mt-3 text-slate-600 dark:text-slate-300">Mac Os</p>
+                </div>
+                <div class="text-center">
+                    <img src="../assets/img/brands/linux-logo.svg" alt="" class="w-20 h-20 mx-auto">
+                    <p class="font-medium mt-3 text-slate-600 dark:text-slate-300">Linux</p>
+                </div>
+                <div class="text-center">
+                    <img src="../assets/img/brands/android-logo.svg" alt="" class="w-20 h-20 mx-auto">
+                    <p class="font-medium mt-3 text-slate-600 dark:text-slate-300">Android</p>
+                </div>
+                <div class="text-center">
+                    <img src="../assets/img/brands/chrome-logo.svg" alt="" class="w-20 h-20 mx-auto">
+                    <p class="font-medium mt-3 text-slate-600 dark:text-slate-300">Chrome</p>
+                </div>
+                <div class="text-center">
+                    <img src="../assets/img/brands/ios-logo.svg" alt="" class="w-20 h-20 mx-auto">
+                    <p class="font-medium mt-3 text-slate-600 dark:text-slate-300">IOS</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Download Section End -->
+
+    <!-- Footer Section Start -->
+    <footer class="bg-slate-950 dark:bg-slate-800">
+        <div
+            class="container flex flex-col items-start md:flex-row md:justify-between md:items-center mx-auto p-5 gap-y-5 md:gap-y-0">
+            <img src="../assets/img/icons/vanilla-logo.svg" alt="">
+            <ul class="footer-lists flex flex-col md:flex-row md:items-center gap-5">
+                <li class="footer-list-item"><a href="#" class="text-white hover:text-green-500">Privacy Notic</a></li>
+                <li class="footer-list-item"><a href="#" class="text-white hover:text-green-500">Contact</a></li>
+                <li class="footer-list-item"><a href="#" class="text-white hover:text-green-500">Why lover?</a></li>
+            </ul>
+        </div>
+    </footer>
+    <!-- Footer Section End -->
+
+    <script>
+        let inputCheck = document.getElementById("inputCheck");
+        inputCheck.addEventListener("click", function () {
+            document.documentElement.classList.toggle("dark");
+        })
+        let navToggleMenu = document.getElementById("nav-toggle-menu");
+        let openNav = document.getElementById("open-nav");
+        let closeNav = document.getElementById("close-nav");
+        openNav.addEventListener("click", function () {
+            navToggleMenu.style.right = "0px";
+            closeNav.style.right = "0px";
+        })
+        closeNav.addEventListener("click", function () {
+            navToggleMenu.style.right = "-100%";
+            closeNav.style.right = "-100%";
+        })
+
+    </script>
+</body>
+
+</html>
